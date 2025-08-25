@@ -1,0 +1,172 @@
+/* Bhai CSS ke bina toh duniya adhoori hai 😂 */
+/* Simple, clean, and thoda sa swag */
+
+:root {
+    --bg: #ffffff;
+    --text: #0f172a; /* slate-900 vibes */
+    --muted: #475569; /* slate-600 */
+    --accent: #2563eb; /* blue-600 */
+    --card: #f1f5f9; /* slate-100 */
+    --border: #e2e8f0; /* slate-200 */
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* Layout */
+body {
+    display: grid;
+    grid-template-columns: 260px 1fr; /* Sidebar + Page */
+    min-height: 100vh;
+}
+
+.sidebar {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    border-right: 1px solid var(--border);
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    background: #fbfdff;
+}
+
+.brand {
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    font-size: 20px;
+}
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--muted);
+    padding: 10px 12px;
+    border-radius: 8px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.nav-link:hover {
+    background: var(--card);
+    color: var(--text);
+}
+
+.nav-link.active {
+    background: #e8f0ff;
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.socials {
+    margin-top: auto;
+}
+
+.social-link {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.page {
+    display: grid;
+    grid-template-rows: auto 1fr auto; /* Header, Main, Footer */
+    min-height: 100vh;
+}
+
+.header {
+    padding: 32px 28px 16px;
+    border-bottom: 1px solid var(--border);
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.subtitle {
+    margin: 8px 0 0;
+    color: var(--muted);
+}
+
+.content {
+    padding: 16px 28px 32px;
+}
+
+.section {
+    padding: 16px 0 24px;
+    border-bottom: 1px dashed var(--border);
+}
+
+.section:last-of-type {
+    border-bottom: none;
+}
+
+.section h2 {
+    margin: 0 0 12px;
+    font-size: 22px;
+}
+
+.skills-list {
+    margin: 0;
+    padding-left: 18px;
+    line-height: 1.9;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+}
+
+.contact-list {
+    margin: 0;
+    padding-left: 18px;
+    line-height: 1.9;
+}
+
+.footer {
+    padding: 16px 28px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+}
+
+/* Responsiveness - Desktop first, but handle narrower screens too */
+@media (max-width: 1100px) {
+    .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 860px) {
+    body { grid-template-columns: 220px 1fr; }
+}
+
+@media (max-width: 720px) {
+    /* Bhai mobile ke liye bhi thoda pyaar */
+    body { grid-template-columns: 1fr; }
+    .sidebar { position: relative; height: auto; flex-direction: row; align-items: center; gap: 12px; }
+    .nav { flex-direction: row; flex-wrap: wrap; }
+    .socials { margin-top: 0; margin-left: auto; }
+}
+
+
