@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Harsh | Full Stack Developer Portfolio" />
+    <title>Harsh | Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Bhai ye layout ka skeleton hai, dheere dheere jaan aa rahi hai 😄 -->
+    <aside class="sidebar">
+        <!-- Bhai ye navbar mast tight hai -->
+        <div class="brand">Harsh</div>
+        <nav class="nav">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        <div class="socials">
+            <a href="https://github.com/harshchill" target="_blank" rel="noreferrer noopener" class="social-link">GitHub</a>
+        </div>
+    </aside>
+
+    <div class="page">
+        <header class="header" id="home">
+            <!-- CSS ke bina toh duniya adhoori hai 😂 -->
+            <h1>Harsh</h1>
+            <p class="subtitle">Full Stack Developer • B.Tech (5th Sem), AKS University Satna • Grad 2027</p>
+        </header>
+
+        <main class="content">
+            <section id="about" class="section">
+                <h2>About</h2>
+                <p>
+                    I'm Harsh, a Full Stack Developer and core member of my university's developer group. I love building web apps,
+                    participating in hackathons, and crafting tools that make life easier. Ranked 1st in Thrixx Hackathon.
+                </p>
+                <p>
+                    Tech stack I vibe with: MERN, Next.js, React, Vite, Python, SQL, HTML, CSS, JS.
+                </p>
+            </section>
+
+            <section id="skills" class="section">
+                <h2>Skills</h2>
+                <ul class="skills-list">
+                    <li>MERN Stack (MongoDB, Express, React, Node)</li>
+                    <li>Next.js, Vite</li>
+                    <li>HTML, CSS, JavaScript</li>
+                    <li>Python, SQL</li>
+                    <li>Version Control (Git/GitHub)</li>
+                    <li>Problem Solving & Hackathons</li>
+                </ul>
+            </section>
+
+            <section id="projects" class="section">
+                <h2>Projects</h2>
+                <div class="projects-grid">
+                    <article class="card">
+                        <h3>Campus Events Hub</h3>
+                        <p>A portal for discovering and managing university events. Built with MERN.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Dev Tools Kit</h3>
+                        <p>Small utilities for developers: JSON formatter, image optimizer, and more.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Hackathon Tracker</h3>
+                        <p>Track hackathons, teams, and rankings. Inspired by my Thrixx experience.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="contact" class="section">
+                <h2>Contact</h2>
+                <ul class="contact-list">
+                    <li><strong>Email</strong>: <a href="mailto:hello@harsh.dev">hello@harsh.dev</a></li>
+                    <li><strong>GitHub</strong>: <a href="https://github.com/harshchill" target="_blank" rel="noreferrer noopener">@harshchill</a></li>
+                    <li><strong>Interests</strong>: Web Development, Hackathons, Building Tools</li>
+                </ul>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>© <span id="year"></span> Harsh • Built with plain HTML, CSS & JS</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
