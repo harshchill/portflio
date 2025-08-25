@@ -8,7 +8,9 @@
     --accent: #1d4ed8; 
     --accent-weak: #e6efff; 
     --card: #f3f6fb; 
-    --border: #e6eaf0; }
+    --border: #e6eaf0; 
+    /* Subtle page background tint */
+    --bg-soft: #f6f8fb; }
 
 * {
     box-sizing: border-box;
@@ -18,7 +20,7 @@ html, body {
     margin: 0;
     padding: 0;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-    background: var(--bg);
+    background: var(--bg-soft);
     color: var(--text);
 }
 
